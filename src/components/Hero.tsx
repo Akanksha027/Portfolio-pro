@@ -4,14 +4,6 @@ import { ArrowRight } from 'lucide-react'
 import { useLenis } from 'lenis/react'
 import WordsPullUp from './WordsPullUp'
 
-const NAV_LINKS = [
-  { label: 'Our story', href: '#about' },
-  { label: 'Collective', href: '#projects' },
-  { label: 'Workshops', href: '#projects' },
-  { label: 'Programs', href: '#projects' },
-  { label: 'Inquiries', href: '#contact' },
-]
-
 const EASE = [0.16, 1, 0.3, 1] as const
 
 export default function Hero() {
