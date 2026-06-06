@@ -16,24 +16,24 @@ export default function About() {
     <section
       id="about"
       ref={sectionRef as React.RefObject<HTMLElement>}
-      className="bg-black py-20 md:py-32 px-4 md:px-6"
+      className="bg-black py-10 md:py-16 px-4 md:px-6 h-full flex flex-col justify-center"
     >
       <div
-        className="max-w-6xl mx-auto rounded-2xl md:rounded-[2rem] px-8 md:px-16 py-16 md:py-24 text-center"
+        className="max-w-6xl mx-auto w-full rounded-2xl md:rounded-[2rem] px-8 md:px-16 py-12 md:py-20 text-center flex flex-col justify-center"
         style={{ background: '#101010' }}
       >
         {/* Label */}
         <p
-          className="text-[10px] sm:text-xs uppercase tracking-[0.15em] text-primary mb-10"
+          className="text-[10px] sm:text-xs uppercase tracking-[0.15em] text-primary mb-6 md:mb-10"
           style={{ opacity: 0.7 }}
         >
           Visual arts
         </p>
 
         {/* Main heading — mixed styles */}
-        <div className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl max-w-3xl mx-auto leading-[0.95] sm:leading-[0.9] mb-10">
+        <div className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl max-w-3xl mx-auto leading-[0.95] sm:leading-[0.9] mb-8 md:mb-10">
           <WordsPullUpMultiStyle
-            containerClassName="text-center"
+            containerClassName="justify-center"
             segments={[
               { text: 'I am Akanksha Singh,', className: 'font-normal text-primary' },
               {
