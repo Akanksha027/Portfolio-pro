@@ -15,7 +15,7 @@ export default function App() {
       </div>
       
       <div id="about-target" />
-      <div className="sticky top-[15vh] z-[2] w-full bg-black transform translate-y-0 shadow-[0_-20px_50px_rgba(0,0,0,0.8)] rounded-t-[4rem] md:rounded-t-[6rem] overflow-hidden border-t border-white/10 h-[85vh] overflow-y-auto">
+      <div className="sticky top-[15vh] z-[2] w-full bg-[#101010] transform translate-y-0 shadow-[0_-20px_50px_rgba(0,0,0,0.8)] rounded-t-[4rem] md:rounded-t-[6rem] overflow-hidden border-t border-white/10 h-[85vh] overflow-y-auto">
         <About />
       </div>
       

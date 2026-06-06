@@ -16,7 +16,7 @@ export default function About() {
     <section
       id="about"
       ref={sectionRef as React.RefObject<HTMLElement>}
-      className="bg-black py-10 md:py-16 px-4 md:px-6 h-full flex flex-col justify-center"
+      className="bg-[#101010] py-10 md:py-16 px-4 md:px-6 h-full flex flex-col justify-center"
     >
       <div
         className="max-w-6xl mx-auto w-full rounded-2xl md:rounded-[2rem] px-8 md:px-16 py-12 md:py-20 text-center flex flex-col justify-center"
